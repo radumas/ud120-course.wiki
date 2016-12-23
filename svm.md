@@ -1,7 +1,7 @@
 # Support Vector Machines
 *Another classifying algorithm, despite being invented by a Russian, it is remarkably popular.*
 
-Takes input data and tries to separate them by a line/surface that tries to maximize distance between the surface and the closests points in the point clouds (the margins). If the surface was too close to one cluster, then the surface would be vulnerable to noise in the data. SVM first tries to classify all points correctly, and then maximize the margin. Though, actually, SVMs can tolerate some outliers.
+Takes input data and tries to separate them by a line/surface that tries to maximize distance between the surface and the closest points in the point clouds (the margins). If the surface was too close to one cluster, then the surface would be vulnerable to noise in the data. SVM first tries to classify all points correctly, and then maximize the margin. Though, actually, SVMs can tolerate some outliers.
 
 ## Non-linear Classification: the Kernel Trick
 SVM contains "kernels" that will change the inputs from not-linearly separable data to higher dimensional spaces that will be linearly separable. The `sklearn` library has a number of common kernels including Support Vector Classifier (SVC).
