@@ -9,35 +9,40 @@ Supervised learning involves training algorithms to predict a target variable, w
 
 Classifiers introduced in this course:
 
- - [decision trees](decision-trees.md)
- - [support vector machines](svm.md)
+ - [decision trees](wiki/Decision-Trees)
+ - [support vector machines](wiki/SVM)
  - []
 
 ### Continuous Target Variable: Regression
 
- [regression](regression.md)
+ [regression](wiki/Regression)
  
- [outliers](outliers.md)
+ [outliers](wiki/Outliers)
 ## Unsupervised Learning
 
 ### Clustering
 
-[clustering](clustering.md)
+[clustering](wiki/Clustering)
 
 ### PCA 
 
-[pca](pca.md)
+[pca](wiki/PCA)
 
 ## Data processing
 
-[text learning](text_learning.md)
+[text learning](wiki/Text-Learning)
 
-[feature scaling](feature_scaling.md)
+[feature scaling](wiki/Feature-Scaling)
 
-[feature scaling](feature_selection.md)
+[feature scaling](wiki/Feature-Selection)
 
+[Identifying Outliers](wiki/Outliers)
 ## Evaluation & validation
 
-[evaluation metrics](evaluation_metrics.md)
+[evaluation metrics](wiki/Evaluation-Metrics)
 
-[validation](validation.md)
+[validation](wiki/Validation)
+
+## Tying it all Together
+
+![](wiki/tying.png)
