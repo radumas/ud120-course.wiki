@@ -16,3 +16,5 @@ Measurable features are directly measurable, but there may be qualities that are
    - Reduce noise
  - Make other algorithms (regression, classification) work better b/c fewer inputs (eigenfaces)
  
+## Image Recognition
+PCA is useful in vision applications because it reduces the number of dimensions from the number of pixels to a more manageable number. Unfortunately the latent features discovered by PCA don't necessarily translate to human-readable features (2 eyes, point nose, etc...). Testing out PCA on the Labelled Faces in the Wild dataset reveals that the accuracy of predictions follows an arc with the number of components. With a greater than optimal number of components, the facial classification model will overfit and accuracy decrease.
