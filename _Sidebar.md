@@ -1,0 +1,16 @@
+[## Classification](wiki/Classification)
+[**Naive Bayes**](wiki/Classification#naive-bayes)
+[**Support Vector Machines**](wiki/Classification#svm)
+[**Decision Trees**](wiki/Classification#decision-trees)
+[**Choose your own Algorithm](wiki/Classification#k-nearest-neighours)
+[## Regressions](wiki/Regression)
+[**Outliers**](wiki/Outliers)
+[## Clustering](wiki/Clustering)
+## Data Processing
+[**Feature Scaling**](wiki/Feature-Scaling)
+[**Text Learning**](wiki/Text-Learning)
+[**Feature Selection**](wiki/Feature-Selection)
+[**Principal Component Analysis**](wiki/PCA)
+## Evaluation & validation
+[**Validation**](wiki/Validation)
+[**Evaluation Metrics**](wiki/Evaluation-Metrics)
