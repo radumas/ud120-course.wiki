@@ -1,7 +1,4 @@
-# Feature Scaling
-Scaling variables by their ranges. The formula introduced scales 
-
-These are implemented in `sklearn.preprocessing`.
+Scaling variables by their ranges. These are implemented in `sklearn.preprocessing`.
 
 ## Scaling is Important In:
 

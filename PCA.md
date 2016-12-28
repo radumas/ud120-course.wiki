@@ -1,5 +1,4 @@
-# Principal Component Analysis
-Reducing dimensionality of data using linear transformations in variables (translation and rotation in coordinate space).
+Principal Component Analysis reduces dimensionality of data using linear transformations in variables (translation and rotation in coordinate space).
 
 Can define shifts as a new origin point, and shifted axes by vectors of the new axes. PCA will also give which direction controls the most variance (the Principal Component). The Principal Component retains the most information possible while compressing the data.
 

@@ -1,4 +1,3 @@
-# Regression
 Linear models can be found in `sklearn.linear_models`
 
 ## Performance Metrics

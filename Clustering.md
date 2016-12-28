@@ -1,10 +1,8 @@
-# Clustering
-A form of unsupervised learning. 
-
-sklearn has some pretty solid documentation giving an overview of different clustering methods.
+A form of unsupervised learning that groups data together into classes without knowing the clusters a priori. [sklearn](http://scikit-learn.org/stable/modules/clustering.html#clustering) has some pretty solid documentation giving an overview of different clustering methods.
 
 ## K-means
-Two steps:
+Two steps:  
+
 1. Assign
 2. Optimize
 

@@ -1,4 +1,4 @@
-# Outliers in Regression
+Outliers can seriously bias estimators in regression since OLS tries to minimize sum of square distance resulting in singular far out values having outsized influences on results.
 
 ## Outlier Detection
 1. Train regression

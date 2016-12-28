@@ -1,5 +1,4 @@
-# Text Learning
-Fundamental problem is that length of documents is non-standard.
+How to transform text documents into observations for algorithms. One fundamental problem is that length of documents is non-standard.
 
 ## Bag o' Words
 Counts frequency of words based on a dictionary of a particular language, to standardize vector length.

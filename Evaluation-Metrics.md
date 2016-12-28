@@ -1,5 +1,3 @@
-# Evaluation Metrics
-
 ## Precision and Recall
 **Recall**: correctly classified a data point given that it was that class
 ```

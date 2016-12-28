@@ -1,5 +1,3 @@
-# Feature Selection
-
 ## Beware of bugs!
 Always be skeptical of results.
 100% accuracy should always make you suspicious. Extraordinary claims require extraordinary proof.
