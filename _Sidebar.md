@@ -2,7 +2,7 @@
 [**Naive Bayes**](wiki/Classification#naive-bayes)  
 [**Support Vector Machines**](wiki/Classification#svm)  
 [**Decision Trees**](wiki/Classification#decision-trees)  
-[**Choose your own Algorithm](wiki/Classification#k-nearest-neighours)  
+[**Choose your own Algorithm**](wiki/Classification#k-nearest-neighours)  
 ## [Regressions](wiki/Regression)  
 [**Outliers**](wiki/Outliers)
 ## [Clustering](wiki/Clustering)
