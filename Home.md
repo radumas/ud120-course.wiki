@@ -6,11 +6,11 @@ The rest of this page provides a high-level summary of each topic covered in the
 
 ## Data processing
 
+[**Feature Scaling**](wiki/Feature-Scaling): normalizing a variable's values by the range of that variable. This is critical for algorithms that compute distances across multiple variables (e.g. [K-Nearest Neighbours Classification](wiki/Classification#k-nearest-neighours))
+
 [**Text Learning**](wiki/Text-Learning): techniques to turn words into numbers, so the algorithms below can actually process them.
 
 [**Feature Selection**](wiki/Feature-Selection): reducing dimensionality by selecting only variables that capture the most variance.
-
-[**Feature Scaling**](wiki/Feature-Scaling): normalizing a variable's values by the range of that variable. This is critical for algorithms that compute distances across multiple variables (e.g. [K-Nearest Neighbours Classification](wiki/Classification#k-nearest-neighours))
 
 [**Identifying Outliers**](wiki/Outliers): particularly important in [regression](wiki/Regression) because of their effect on slopes, but bugs/outrageous values in the data will also affect other algorithms. 
 
@@ -22,8 +22,8 @@ Supervised learning involves training algorithms to predict a target variable, w
 Classifiers introduced in this course:
 
  - [**naive bayes**](wiki/Classification#naive-bayes)
- - [**decision trees**](wiki/Classification#decision-trees)
  - [**support vector machines**](wiki/Classification#svm)
+ - [**decision trees**](wiki/Classification#decision-trees)
  - [**k-nearest neighours**](wiki/Classification#k-nearest-neighours)
  - [**AdaBoost**](wiki/Classification#adaboost)
  - [**Random Forests**](wiki/Classification#random-forests)
